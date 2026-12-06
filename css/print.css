@@ -1,0 +1,10 @@
+/* «Зберегти як PDF» = друк сторінки результату */
+@page { margin: 16mm; }
+body { background: #fff !important; color: #000 !important; }
+body::before, .site-header, .skip, .result__actions, .hint, noscript { display: none !important; }
+.print-only { display: block !important; color: #444; }
+.result { max-width: none; }
+.result__card, .review__item { box-shadow: none !important; border-color: #999 !important; background: #fff !important; }
+.review__item { break-inside: avoid; }
+.muted, .lead, .ring__of, .facts { color: #333 !important; }
+.ring__fg { animation: none; stroke: #000; }

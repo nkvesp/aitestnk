@@ -1,0 +1,13 @@
+{
+  "name": "itest-vortex",
+  "version": "3.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "pages": "node scripts/pages.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/engine.test.mjs tests/userLogic.test.mjs tests/teacher.test.mjs",
+    "start": "npx serve ."
+  },
+  "devDependencies": { "esbuild": "^0.24.0" }
+}

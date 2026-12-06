@@ -1,0 +1,12 @@
+{
+  "name": "АйТест — тести з веб-розробки",
+  "short_name": "АйТест",
+  "description": "Тести з HTML, CSS, JavaScript та інших тем: випадкові питання, розбір помилок, XP і рівні.",
+  "lang": "uk",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4fb",
+  "theme_color": "#5b21d6",
+  "icons": [{ "src": "./assets/images/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
